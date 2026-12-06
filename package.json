@@ -1,0 +1,22 @@
+{
+  "name": "suga-wa-hd-backend",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Local Baileys backend for Suga WA HD (chat, original-quality files, status, call events)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.2",
+    "pino": "^9.6.0"
+  },
+  "allowScripts": {
+    "@whiskeysockets/baileys@7.1.0": true,
+    "protobufjs@7.6.6": true
+  }
+}
